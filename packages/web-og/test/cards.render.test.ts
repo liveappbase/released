@@ -1,5 +1,5 @@
 // Real-render gate (#94): renders every OG card shape under the Workers runtime
-// (workerd, via @cloudflare/vitest-pool-workers) and asserts a valid non-empty
+// (workerd, via @cloudflare/vitest-plugin) and asserts a valid non-empty
 // PNG. The routing tests mock workers-og, so a satori throw — the #56 failure
 // that shipped a blank dynamic OG card for several cycles — still returned 200
 // + image/png with a 0-byte body and passed the gate. This file renders for

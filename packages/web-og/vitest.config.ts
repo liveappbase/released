@@ -1,10 +1,6 @@
 import { configDefaults, defineConfig } from 'vitest/config';
 
 export default defineConfig({
-  esbuild: {
-    jsx: 'automatic',
-    jsxImportSource: 'hono/jsx',
-  },
   test: {
     // Plain-Node tests only. The real-render tests (*.render.test.ts) run under
     // the Workers pool (vitest.workers.config.ts) because workers-og's wasm only
