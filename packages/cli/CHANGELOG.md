@@ -1,5 +1,11 @@
 # git-released
 
+## 0.3.0
+
+### Minor Changes
+
+- 894672d: Require Node 22 or newer. Node 20 is end-of-life and no Node 20 release drops the compromised eMudhra intermediate CAs, so CI no longer tests it.
+
 ## 0.2.0
 
 ### Minor Changes

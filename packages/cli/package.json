@@ -1,6 +1,6 @@
 {
   "name": "git-released",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Find the first release containing a git commit — CLI. (Published as `git-released` because the unscoped `released` name on npm was taken in 2014.)",
   "keywords": [
     "git",
