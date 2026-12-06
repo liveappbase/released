@@ -7,18 +7,17 @@
 //
 // @cloudflare/vitest-plugin is the renamed @cloudflare/vitest-pool-workers
 // (retired at 0.23.0). It exposes the same `cloudflareTest` vitest plugin.
+//
+// JSX: vitest transforms with oxc, which reads `jsxImportSource: hono/jsx` from
+// tsconfig.json. An `esbuild` JSX block here would be ignored.
 import { cloudflareTest } from '@cloudflare/vitest-plugin';
 import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
-  esbuild: {
-    jsx: 'automatic',
-    jsxImportSource: 'hono/jsx',
-  },
   plugins: [
     cloudflareTest({
-      // Test-only config (no Service Binding) — see wrangler.test.toml. wrangler
-      // bundles workers-og's wasm natively for workerd from this config.
+      // Test-only config (no Service Binding) — see wrangler.test.toml. The
+      // plugin loads workers-og's wasm as a module for workerd from this config.
       wrangler: { configPath: './wrangler.test.toml' },
     }),
   ],
