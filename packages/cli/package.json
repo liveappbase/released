@@ -40,15 +40,15 @@
     "dev": "tsx src/cli.ts"
   },
   "dependencies": {
-    "cac": "^7.0.1",
+    "cac": "^7.1.1",
     "micromark": "^4.0.3"
   },
   "devDependencies": {
     "@released/core": "workspace:*",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "tsup": "^8.3.5",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.10"
   },
   "engines": {
